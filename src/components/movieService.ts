@@ -31,7 +31,10 @@ export function getMoviesByWatchedStatus(items: Movie[], watched: boolean): Movi
   return items
     .flatMap((movie) => [
       { ...movie, isSequel: false },
-      ...(movie.sequels ?? []).map((sequel) => ({ ...sequel, isSequel: true }))
+      ...(movie.sequels ?? []).map((sequel) => ({
+        ...sequel,
+        isSequel: movie.watched === watched
+      }))
     ])
     .filter((movie) => movie.watched === watched)
 }
