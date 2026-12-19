@@ -357,12 +357,12 @@
   {
     "id": 62,
     "title": "Iniemamocni",
-    "watched": false,
+    "watched": true,
     "sequels": [
       {
         "id": 63,
         "title": "Iniemamocni 2",
-        "watched": false
+        "watched": true
       }
     ]
   },
